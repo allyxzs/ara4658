@@ -1,0 +1,33 @@
+{
+ "n": 4658,
+ "name": "DIY Solar Energy Guide",
+ "function": "Interactive diy solar energy guide with educational guidance, myths and truths and FAQs",
+ "palette": "#ff79c6",
+ "layout": "rail",
+ "port": 46580,
+ "defaults": [
+  14.0,
+  3.5,
+  1.0,
+  7.0
+ ],
+ "result": [
+  10.5,
+  1.5,
+  10.5,
+  25.0
+ ],
+ "inputs": [
+  "Topics to learn (solar setups)",
+  "Topics already covered",
+  "Topics per week",
+  "Weeks of study"
+ ],
+ "outputs": [
+  "Topics left",
+  "Needed per week",
+  "Projected covered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"52\" r=\"16\" fill=\"none\" stroke=\"#ff79c6\" stroke-width=\"6\"/><path d=\"M60 20 v10 M60 74 v10 M28 52 h10 M82 52 h10 M38 30 l7 7 M75 67 l7 7 M82 30 l-7 7 M45 67 l-7 7 M34 100 h52 M44 92 h32\" stroke=\"#ff79c6\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
